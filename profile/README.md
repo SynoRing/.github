@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">SynoRing Labs</h1>
+<h1 align="center">Syno Labs</h1>
 
 <p align="center">
   <strong>Your world, at your fingertips.</strong><br />
